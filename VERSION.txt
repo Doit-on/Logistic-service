@@ -2,10 +2,10 @@
 Logistics LMI Team - Enterprise Fleet Management
 บริษัท ล๊อกแมท อินทิเกรชั่น จำกัด (LMI)
 =====================================================
-Version: v2.1.0
-Build Date: 2026-12-30 07:56:16
+Version: v2.1.1
+Build Date: 2026-12-30 08:06:17
 Target: GitHub Pages (doit-on.github.io/Logistic-service)
-Features in Logistics LMI Team v2.1.0:
+Features in Logistics LMI Team v2.1.1:
 1. Dedicated LMI Operating System (แยกโปรแกรมเด็ดขาด ไม่ปนกับ NNAP):
    - ล็อคระบบสังกัด LMI 100% ใช้งานง่าย ชัดเจน ไม่สับสน
    - ฐานข้อมูลและแคชแยก Namespace (lmi_team_*) ป้องกันข้อมูลชนกัน
