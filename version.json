@@ -1,7 +1,7 @@
 {
   "appName": "Logistics LMI Team",
   "entityId": "ENT-LMI",
-  "appVersion": "v2.1.5",
+  "appVersion": "v2.1.6",
   "updatedAt": "2026-12-30",
   "masterStandard": "v2.2.10"
 }
